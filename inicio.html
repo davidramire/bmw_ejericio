@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BMW Colombia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR SUPERIOR -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                BMW
+            </div>
+
+            <nav>
+                <ul>
+                    <li>Vehículos</li>
+                    <li>Comprar</li>
+                    <li>Propietarios</li>
+                    <li>Ofertas</li>
+                </ul>
+            </nav>
+
+            <label for="login-toggle" class="login-link">
+                Iniciar sesión
+            </label>
+        </div>
+    </header>
+
+    <!-- HERO PRINCIPAL -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>El poder de elegir</h1>
+            <p>Descubre innovación, diseño y tecnología en cada modelo.</p>
+            <button>Explorar modelos</button>
+        </div>
+    </section>
+
+    <!-- Checkbox oculto -->
+    <input type="checkbox" id="login-toggle">
+
+    <!-- MODAL LOGIN -->
+    <div class="login-modal">
+        <div class="login-box">
+            <label for="login-toggle" class="close">&times;</label>
+            <h2>Iniciar sesión</h2>
+
+            <form>
+                <input type="text" placeholder="Correo electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit">Continuar</button>
+            </form>
+
+            <p class="register">¿No tienes cuenta? Regístrate</p>
+        </div>
+    </div>
+
+</body>
+</html>
